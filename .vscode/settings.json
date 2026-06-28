@@ -1,0 +1,7 @@
+{
+    "java.import.exclusions": [
+        "**/android/**",
+        "**/.pub-cache/**",
+        "**/flutter_tools/**"
+    ]
+}
